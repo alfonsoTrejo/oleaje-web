@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oleaje: juego de palabras</title>
+<meta name="description" content="Juego de palabras en español para iPhone. Encuentra la palabra oculta por la forma de su onda.">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+<a href="./"><img src="img/icono.png" alt="">Oleaje</a>
+<nav aria-label="Páginas">
+<a href="ayuda.html">Ayuda y contacto</a>
+<a href="privacidad.html">Privacidad</a>
+<a href="terminos.html">Términos</a>
+</nav>
+</header>
+<main>
+<div class="inicio">
+<div class="texto">
+<h1>Adivina la palabra por su onda</h1>
+<p>Cada letra tiene una altura, así que cada palabra dibuja una onda distinta. Oleaje te muestra la onda y tú encuentras la palabra.</p>
+<span class="pronto">Próximamente en la App Store</span>
+</div>
+<div id="juego" class="tarjeta">
+<svg viewBox="0 0 360 210" role="img" aria-label="Onda de una palabra oculta y la de la palabra que escribes">
+<defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop stop-color="var(--mar)" stop-opacity=".45"/><stop offset="1" stop-color="var(--mar)" stop-opacity="0"/></linearGradient></defs>
+<g stroke="var(--guia)" stroke-dasharray="2 5"><path d="M20 55.2H340"/><path d="M20 88.4H340"/><path d="M20 121.6H340"/><path d="M20 154.8H340"/></g>
+<path id="area" fill="url(#g)"/>
+<path id="oculta" fill="none" stroke="var(--mar)" stroke-width="3.5" stroke-linecap="round"/>
+<path id="tuya" fill="none" stroke="var(--boya)" stroke-width="3" stroke-linecap="round"/>
+<g id="puntos" fill="var(--boya)" stroke="var(--tarjeta)" stroke-width="1.5"></g>
+</svg>
+<form autocomplete="off">
+<input id="palabra" aria-label="Tu palabra de cinco letras" placeholder="Tu palabra" maxlength="5" autocapitalize="characters" autocorrect="off" spellcheck="false">
+<button>Otra onda</button>
+</form>
+<p id="marca" role="status"><i id="muestra"></i><span id="dice"></span></p>
+</div>
+</div>
+<section>
+<h2>Un vistazo al juego</h2>
+<p class="suave">También hay partidas al azar, sin límite.</p>
+<div class="tira" tabindex="0" role="region" aria-label="Capturas de Oleaje">
+<figure><img src="img/hoy.png" width="603" height="1212" alt="Partida del día con la onda oculta y las de tres intentos"><figcaption><b>Hoy</b>Una palabra al día, igual para todos.</figcaption></figure>
+<figure><img src="img/niebla.png" width="603" height="1212" alt="Nivel con niebla que cubre parte de la onda"><figcaption><b>Travesía</b>60 niveles. En algunos, la niebla tapa la onda.</figcaption></figure>
+<figure><img src="img/mapa.png" width="603" height="1212" alt="Mapa de niveles con estrellas"><figcaption><b>Seis mares</b>Cada uno tiene su propia regla.</figcaption></figure>
+<figure><img src="img/reto.png" width="603" height="1212" alt="Reto ganado con la palabra señal"><figcaption><b>Retos</b>Elige una palabra y comparte su código.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Hecho en español</h2>
+<p>Más de 8,000 palabras válidas, con la Ñ en su lugar y sin tener que escribir las tildes. No necesitas crear una cuenta y puedes jugar sin conexión.</p>
+</section>
+</main>
+<script src="onda.js"></script>
+<footer>
+<a href="ayuda.html">Ayuda y contacto</a>
+<a href="privacidad.html">Privacidad</a>
+<a href="terminos.html">Términos</a>
+<p>© 2026 Cubitworks</p>
+</footer>
+</body>
+</html>

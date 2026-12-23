@@ -1,0 +1,35 @@
+:root{color-scheme:light dark;--fondo:light-dark(#f2f2f7,#000);--tarjeta:light-dark(#fff,#1c1c1e);--texto:light-dark(#000,#fff);--suave:light-dark(#5b5b61,#a5a5ac);--linea:light-dark(#d9d9de,#38383a);--relleno:light-dark(#e9e9ed,#2c2c2e);--tinte:light-dark(#0b6e75,#5fc8cb);--sobre:light-dark(#fff,#00282b);--mar:light-dark(#0b7f86,#5fc8cb);--boya:light-dark(#d2451e,#ff8a5f);--guia:light-dark(#d1d1d6,#48484a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--tinte)}:focus-visible{outline:3px solid var(--tinte);outline-offset:3px;border-radius:6px}
+header,main,footer{max-width:1080px;margin:auto;padding-inline:20px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:14px}
+header>a{display:flex;align-items:center;gap:10px;color:var(--texto);font-weight:700;font-size:20px;text-decoration:none}
+header img{width:38px;height:38px;border-radius:9px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{padding-block:11px;text-decoration:none}nav a[aria-current]{color:var(--texto);font-weight:600}
+h1{font-size:clamp(34px,5.4vw,54px);line-height:1.06;letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,34px);line-height:1.15;letter-spacing:-.015em;margin:0 0 8px}
+p{margin:0 0 14px}.suave{color:var(--suave)}
+.tarjeta{background:var(--tarjeta);border-radius:20px}
+.inicio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 56px;align-items:center;padding-block:clamp(24px,5vw,64px)}
+.inicio .texto p{font-size:19px;max-width:32em}
+.pronto{display:inline-block;background:var(--tinte);color:var(--sobre);font-weight:600;border-radius:25px;padding:12px 24px}
+#juego{padding:16px}
+#juego svg{display:block;width:100%;height:auto;aspect-ratio:360/210}
+#juego form{display:flex;gap:10px;margin-top:14px}
+#juego input{flex:1;height:50px;border:0;border-radius:14px;background:var(--relleno);color:var(--texto);font-family:inherit;font-size:22px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;padding:0 16px}
+#juego input::placeholder{letter-spacing:0;font-size:17px;font-weight:400;text-transform:none;color:var(--suave)}
+#juego button{height:50px;border:0;border-radius:25px;background:var(--tinte);color:var(--sobre);font-family:inherit;font-size:17px;font-weight:600;padding:0 20px;cursor:pointer}
+#marca{display:flex;align-items:center;gap:10px;min-height:28px;margin:12px 2px 0}
+#marca i{flex:none;width:20px;height:20px;border-radius:5px;background:var(--relleno)}
+section{padding-block:clamp(28px,4vw,48px)}
+.tira{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;margin:24px -20px 0;padding:0 20px 12px}
+.tira figure{flex:1 0 220px;max-width:250px;margin:0;scroll-snap-align:center}
+.tira img{display:block;width:100%;height:auto;border-radius:26px;border:6px solid light-dark(#17191a,#3a3a3c)}
+figcaption{margin-top:12px;color:var(--suave);font-size:16px;line-height:1.4}figcaption b{display:block;color:var(--texto);font-size:18px}
+.lista{overflow:hidden;margin:0 0 28px}
+.lista>div{margin-left:18px;padding:14px 18px 14px 0}.lista>div+div{border-top:1px solid var(--linea)}
+.lista h2,.lista h3{font-size:17px;font-weight:600;letter-spacing:0;line-height:1.4;margin:0}.lista p{margin:2px 0 0;color:var(--suave)}
+.hoja{max-width:720px;padding-block:20px 32px}.hoja h1{font-size:36px;margin-bottom:8px}.hoja>h2{font-size:22px;margin:0 0 10px 18px}
+footer{color:var(--suave);font-size:15px;padding-block:24px 40px}footer a{display:inline-block;padding-block:8px;margin-right:18px}
+@media(prefers-reduced-motion:no-preference){#tuya{transition:d .25s ease-out}}
